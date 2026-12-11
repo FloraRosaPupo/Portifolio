@@ -9,7 +9,7 @@ Portfólio profissional de Flora Rosa Pupo, engenheira de IA e desenvolvedora Fu
 | Projeto | O que faz | Tecnologias principais |
 | --- | --- | --- |
 | [Chat com contratos](https://github.com/FloraRosaPupo/chat-com-contratos) | Consulta contratos com citações de cláusula e página, compara respostas com e sem RAG e inclui avaliações automatizadas na CI. | Flutter, Python, FastAPI, ChromaDB, embeddings e Ollama. |
-| [Assistente de pesquisa](https://github.com/FloraRosaPupo/assistente-pesquisa) | Consulta artigos científicos com RAG e fontes citadas; usa servidores MCP para busca no arXiv, ingestão e recuperação de trechos. | Python, LangGraph, MCP, pgvector e Ollama. |
+| [Assistente de pesquisa](https://github.com/FloraRosaPupo/assistente-pesquisa) | Consulta artigos científicos com RAG corretivo e fontes conferidas em código; três grafos LangGraph aninhados, servidores MCP para arXiv e trechos, traces no LangSmith, golden dataset de 31 casos e 77 testes. | Python, LangGraph, MCP, pgvector, Ollama e LangSmith. |
 | [RepoMentor: código](https://github.com/FloraRosaPupo/repomentor) · [app na Vercel](https://repomentor-alpha.vercel.app) | Explora repositórios públicos, issues e caminhos para contribuir com apoio do Gemma. | React, JavaScript, Vite, Python, FastAPI, HTTPX, Pydantic, GitHub API, Gemma 4, Google AI Studio e integração opcional com Vertex AI. |
 | [Triagem](https://github.com/FloraRosaPupo/ticket-triage-ml) | Sugere assuntos para chamados de suporte e organiza a revisão em um painel Kanban. | React, JavaScript, Parcel, Python, scikit-learn, TF-IDF, regressão logística, NumPy, SciPy, Joblib, RandomAPI, MyMemory e Playwright. |
 | [Avalia](https://github.com/FloraRosaPupo/projeto_Avalia) | Projeto de aprendizado para correção de provas com IA, gestão de turmas e acompanhamento de resultados. | Flutter, Dart, Cubit/BLoC, Supabase, Google Gemini, Equatable, Lottie, Flutter Test, bloc_test e Mocktail. |
@@ -20,7 +20,7 @@ A página principal destaca Engenharia de IA. Os seis projetos compartilham o me
 ### Demonstrações
 
 - [Chat com contratos - MP4, aproximadamente 12 segundos](web/previews/chat-com-contratos.mp4): comparação com/sem RAG e navegação por recuperação, prompts e mapa de embeddings.
-- [Assistente de pesquisa - MP4, 18 segundos](web/previews/assistente-pesquisa.mp4): pergunta, resposta em streaming e consulta às fontes.
+- [Assistente de pesquisa - MP4, 20 segundos](web/previews/assistente-pesquisa.mp4): execução real no LangGraph Studio, com o subgrafo de recuperação, a checagem de citações e o trace no LangSmith.
 
 Essas duas gravações usam as interfaces reais com dados e respostas simulados, identificados no vídeo. Não executam inferência de modelos nem medem desempenho de recuperação. Os arquivos somam aproximadamente 231 KB; as imagens estáticas estão em `assets/projects/`. Os scripts `capture-ai-projects.cjs`, `capture-research-api.py` e `encode-ai-projects.py` documentam o processo, descrito em [docs/portfolio-conteudo.md](docs/portfolio-conteudo.md).
 

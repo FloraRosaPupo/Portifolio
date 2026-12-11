@@ -40,3 +40,5 @@ Os certificados também aparecem separadamente na página: Claude in Action e Mo
 Os cards de Chat com contratos e Assistente de pesquisa foram posicionados junto dos projetos na página de desenvolvimento e adicionados à seção Meu trabalho com IA na rota `/ia`. Ambas as páginas reutilizam as descrições, imagens e vídeos dos mesmos projetos.
 
 Organização final solicitada: na página de desenvolvimento, os seis projetos estão no mesmo carrossel com abas. Na rota `/ia`, Chat com contratos e Assistente de pesquisa são os itens 4 e 5 do carrossel de trabalho, após os três estudos anteriores. Os cards separados foram removidos.
+
+Assistente de pesquisa ganhou nova prévia (MP4 H.264, 1080 × 750, 12 quadros/s, 20 s, sem áudio, cerca de 176 KB) e nova imagem estática. Ao contrário da gravação anterior, que usava texto e fonte demonstrativos, as duas vêm de uma execução real no LangGraph Studio (subgrafo de recuperação e checagem de citações) e de um trace real do LangSmith, recortadas do vídeo de divulgação do projeto. A descrição passou a citar números conferidos no repositório: golden dataset de 31 casos e 77 testes automatizados.
