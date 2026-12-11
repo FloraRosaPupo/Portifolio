@@ -30,10 +30,10 @@ const translations = <String, (String, String)>{
     "Local RAG for querying contracts with clause and page citations. Compares answers with and without RAG and includes automated evaluations in CI.",
     "RAG local para consultar contratos con citas de cláusula y página. Compara respuestas con y sin RAG e incluye evaluaciones automatizadas en CI."
   ),
-  "Consulta artigos científicos com RAG e fontes citadas. LangGraph orquestra a recuperação e a resposta; servidores MCP expõem busca no arXiv, ingestão e consulta de trechos.":
+  "Consulta artigos científicos com RAG corretivo e fontes conferidas em código. Três grafos LangGraph aninhados decidem a rota, buscam no pgvector, filtram com um LLM-juiz e ampliam a base pelo arXiv via MCP. Traces no LangSmith, golden dataset de 31 casos e 77 testes automatizados.":
       (
-    "Queries scientific papers with RAG and cited sources. LangGraph orchestrates retrieval and responses; MCP servers expose arXiv search, ingestion and passage retrieval.",
-    "Consulta artículos científicos con RAG y fuentes citadas. LangGraph orquesta la recuperación y la respuesta; servidores MCP exponen búsqueda en arXiv, ingesta y consulta de fragmentos."
+    "Queries scientific papers with corrective RAG and sources checked in code. Three nested LangGraph graphs route the question, search pgvector, filter with an LLM judge and expand the knowledge base from arXiv via MCP. LangSmith traces, a 31-case golden dataset and 77 automated tests.",
+    "Consulta artículos científicos con RAG correctivo y fuentes verificadas en código. Tres grafos LangGraph anidados deciden la ruta, buscan en pgvector, filtran con un LLM juez y amplían la base desde arXiv vía MCP. Trazas en LangSmith, golden dataset de 31 casos y 77 pruebas automatizadas."
   ),
   'Simulador educativo de uma base em Marte, criado com Kevyn na equipe Kera para o NASA Space Apps Challenge 2026. Flutter Web e Dart sustentam as decisões da missão, com uma cena 3D em Three.js. A assistente AURA usa busca lexical local em referências da NASA. O backend opcional em Node.js permite usar RAG com modelos de linguagem e validação de fontes.': (
     'An educational Mars base simulator built with Kevyn on Team Kera for the 2026 NASA Space Apps Challenge. Flutter Web and Dart power the mission decisions, with a 3D scene in Three.js. The AURA assistant searches NASA references locally using lexical retrieval. An optional Node.js backend supports RAG with language models and source validation.',

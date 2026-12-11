@@ -122,8 +122,8 @@ const aiProjects = [
   ),
   (
     'Assistente de pesquisa',
-    'Consulta artigos científicos com RAG e fontes citadas. LangGraph orquestra a recuperação e a resposta; servidores MCP expõem busca no arXiv, ingestão e consulta de trechos.',
-    ['Python', 'LangGraph', 'MCP', 'pgvector', 'RAG'],
+    'Consulta artigos científicos com RAG corretivo e fontes conferidas em código. Três grafos LangGraph aninhados decidem a rota, buscam no pgvector, filtram com um LLM-juiz e ampliam a base pelo arXiv via MCP. Traces no LangSmith, golden dataset de 31 casos e 77 testes automatizados.',
+    ['Python', 'LangGraph', 'MCP', 'pgvector', 'RAG', 'LangSmith'],
     'https://github.com/FloraRosaPupo/assistente-pesquisa',
   ),
   (
